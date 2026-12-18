@@ -26,20 +26,20 @@
   {
     "full_name": "Azure/azure-iot-middleware-freertos",
     "stargazers_count": 94,
-    "open_issues_count": 19,
+    "open_issues_count": 20,
     "forks_count": 39
   },
   {
     "full_name": "tensorflow/tensorflow",
-    "stargazers_count": 200150,
-    "open_issues_count": 3511,
-    "forks_count": 77175
+    "stargazers_count": 200227,
+    "open_issues_count": 3498,
+    "forks_count": 76815
   },
   {
     "full_name": "microsoft/vscode",
-    "stargazers_count": 194382,
-    "open_issues_count": 21911,
-    "forks_count": 43821
+    "stargazers_count": 194507,
+    "open_issues_count": 21016,
+    "forks_count": 43445
   },
   {
     "full_name": "PracticalDL/Practical-Deep-Learning-Book",
@@ -49,9 +49,9 @@
   },
   {
     "full_name": "rism-digital/verovio",
-    "stargazers_count": 1000,
-    "open_issues_count": 200,
-    "forks_count": 276
+    "stargazers_count": 1002,
+    "open_issues_count": 199,
+    "forks_count": 277
   },
   {
     "full_name": "fiebrink1/wekinator",
@@ -98,8 +98,8 @@
   {
     "full_name": "kosmos/awesome-generative-art",
     "stargazers_count": 1863,
-    "open_issues_count": 16,
-    "forks_count": 112
+    "open_issues_count": 14,
+    "forks_count": 110
   },
   {
     "full_name": "ouralien/raspberry-pi-chromium-kiosk-mode",
@@ -121,7 +121,7 @@
   },
   {
     "full_name": "twitter/opensource-website",
-    "stargazers_count": 3387,
+    "stargazers_count": 3389,
     "open_issues_count": 71,
     "forks_count": 838
   },
@@ -133,27 +133,27 @@
   },
   {
     "full_name": "CreateJS/SoundJS",
-    "stargazers_count": 4597,
+    "stargazers_count": 4596,
     "open_issues_count": 95,
     "forks_count": 815
   },
   {
     "full_name": "musescore/MuseScore",
-    "stargazers_count": 15598,
-    "open_issues_count": 4578,
-    "forks_count": 3498
+    "stargazers_count": 15618,
+    "open_issues_count": 4574,
+    "forks_count": 3500
   },
   {
     "full_name": "textmate/textmate",
-    "stargazers_count": 14591,
+    "stargazers_count": 14594,
     "open_issues_count": 23,
-    "forks_count": 1771
+    "forks_count": 1773
   },
   {
     "full_name": "opencv/opencv",
-    "stargazers_count": 92059,
-    "open_issues_count": 2997,
-    "forks_count": 57169
+    "stargazers_count": 92091,
+    "open_issues_count": 2991,
+    "forks_count": 57168
   },
   {
     "full_name": "ImanolGo/Hearing-View",
