@@ -27,19 +27,19 @@
     "full_name": "Azure/azure-iot-middleware-freertos",
     "stargazers_count": 94,
     "open_issues_count": 20,
-    "forks_count": 39
+    "forks_count": 40
   },
   {
     "full_name": "tensorflow/tensorflow",
-    "stargazers_count": 200227,
-    "open_issues_count": 3498,
-    "forks_count": 76815
+    "stargazers_count": 200297,
+    "open_issues_count": 3520,
+    "forks_count": 76845
   },
   {
     "full_name": "microsoft/vscode",
-    "stargazers_count": 194507,
-    "open_issues_count": 21016,
-    "forks_count": 43445
+    "stargazers_count": 194628,
+    "open_issues_count": 20872,
+    "forks_count": 43482
   },
   {
     "full_name": "PracticalDL/Practical-Deep-Learning-Book",
@@ -49,13 +49,13 @@
   },
   {
     "full_name": "rism-digital/verovio",
-    "stargazers_count": 1002,
+    "stargazers_count": 1008,
     "open_issues_count": 199,
-    "forks_count": 277
+    "forks_count": 278
   },
   {
     "full_name": "fiebrink1/wekinator",
-    "stargazers_count": 321,
+    "stargazers_count": 322,
     "open_issues_count": 13,
     "forks_count": 53
   },
@@ -85,7 +85,7 @@
   },
   {
     "full_name": "manoloide/AllSketchs",
-    "stargazers_count": 879,
+    "stargazers_count": 880,
     "open_issues_count": 1,
     "forks_count": 141
   },
@@ -97,9 +97,9 @@
   },
   {
     "full_name": "kosmos/awesome-generative-art",
-    "stargazers_count": 1863,
-    "open_issues_count": 14,
-    "forks_count": 110
+    "stargazers_count": 1865,
+    "open_issues_count": 15,
+    "forks_count": 111
   },
   {
     "full_name": "ouralien/raspberry-pi-chromium-kiosk-mode",
@@ -121,13 +121,13 @@
   },
   {
     "full_name": "twitter/opensource-website",
-    "stargazers_count": 3389,
+    "stargazers_count": 3390,
     "open_issues_count": 71,
-    "forks_count": 838
+    "forks_count": 839
   },
   {
     "full_name": "adobe/adobe.github.com",
-    "stargazers_count": 1710,
+    "stargazers_count": 1714,
     "open_issues_count": 36,
     "forks_count": 381
   },
@@ -139,21 +139,21 @@
   },
   {
     "full_name": "musescore/MuseScore",
-    "stargazers_count": 15618,
-    "open_issues_count": 4574,
-    "forks_count": 3500
+    "stargazers_count": 15648,
+    "open_issues_count": 4570,
+    "forks_count": 3509
   },
   {
     "full_name": "textmate/textmate",
-    "stargazers_count": 14594,
+    "stargazers_count": 14595,
     "open_issues_count": 23,
-    "forks_count": 1773
+    "forks_count": 1775
   },
   {
     "full_name": "opencv/opencv",
-    "stargazers_count": 92091,
-    "open_issues_count": 2991,
-    "forks_count": 57168
+    "stargazers_count": 92132,
+    "open_issues_count": 3016,
+    "forks_count": 57177
   },
   {
     "full_name": "ImanolGo/Hearing-View",
